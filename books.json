@@ -1,0 +1,13 @@
+[
+    {
+        "book_id": "41",
+        "title": "python programming",
+        "author": "poornima madam",
+        "genre": "code",
+        "total_pages": 500,
+        "pages_read": 250,
+        "reading_date": "5-12-1997",
+        "progress": 50.0,
+        "status": "Reading"
+    }
+]
